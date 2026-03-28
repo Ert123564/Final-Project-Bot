@@ -1,2 +1,2 @@
-# Finael-Project-Bot
+# Final-Project-Bot
 A school bot project
