@@ -1,1 +1,1 @@
-token = '8789444085:AAGvfbwJvipijsC9qhkJYd8uxW1-5cHxWKo'
+token = 'ВАШ_ТОКЕН_СЮДА'
