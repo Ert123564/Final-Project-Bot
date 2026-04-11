@@ -24,7 +24,7 @@ python
 token = 'ВАШ_ТЕЛЕГРАМ_ТОКЕН'
 
 Запустите бота:
-bash
+```bash
 python main.py
 
 ---
